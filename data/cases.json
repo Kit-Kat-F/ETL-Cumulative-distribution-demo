@@ -1,0 +1,14 @@
+[
+  {"county": "AB", "date": "2026-06-15", "total_cases": 19046},
+  {"county": "AB", "date": "2026-06-16", "total_cases": 19150},
+  {"county": "AB", "date": "2026-06-17", "total_cases": 19140},
+  {"county": "CJ", "date": "2026-06-15", "total_cases": 30210},
+  {"county": "CJ", "date": "2026-06-16", "total_cases": 30340},
+  {"county": "CJ", "date": "2026-06-17", "total_cases": 30410},
+  {"county": "TM", "date": "2026-06-15", "total_cases": 21080},
+  {"county": "TM", "date": "2026-06-16", "total_cases": null},
+  {"county": "TM", "date": "2026-06-17", "total_cases": 21205},
+  {"county": "BV", "date": "2026-06-15", "total_cases": 18020},
+  {"county": "BV", "date": "2026-06-16", "total_cases": 18095},
+  {"county": "BV", "date": "2026-06-17", "total_cases": 18150, "vaccinated_total": 412000}
+]
